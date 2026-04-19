@@ -1,0 +1,34 @@
+🚀 What You MUST Know as Java Developer
+Minimum Required:
+
+✅ git init
+✅ git clone
+✅ git add
+✅ git commit
+✅ git push
+✅ git pull
+✅ branching
+✅ merge
+✅ conflict resolve
+✅ PR process
+✅ .gitignore
+
+🚀 What Helps for 20+ LPA
+
+✅ rebase
+✅ stash
+✅ cherry-pick
+✅ release tags
+✅ CI/CD integration
+
+🔥 My Suggestion for You (3.8 Years Experience)
+
+Since you’re backend-focused:
+
+Focus on:
+
+Real company Git flow
+PR reviews
+Merge conflicts
+Rollback production code
+Spring Boot repo management
